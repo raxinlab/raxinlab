@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Raymond Paradell</h1>
 <h3 align="center">A passionate Junior Software Developer from Dominican Republic</h3>
 
-- 🔭 I’m currently working on [Pactolus Engine Prototype AI](https://github.com/RaxDotPy/pactolus-engine-prototype-ai-solution-for-dr-informal-economy)
+- 🔭 I’m currently working on [Ruleta Randomness Analysis](https://github.com/raxcode1/ruleta-express-randomness-analysis)
 
 - 🌱 I’m currently learning **Lead AI Engineer / Full-Stack Data Solutions Architect / AI-Agentic Data Engineer**
 
