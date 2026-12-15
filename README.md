@@ -1,44 +1,74 @@
-<h1 align="center">Hi 👋, I'm Raymond Paradell</h1>
-<h3 align="center">A passionate Junior Software Developer from Dominican Republic</h3>
+<a href="https://raxlab.tech"><img src="assets/banner.png" alt="Raymond Paradell, Junior Software Developer. I grew two YouTube channels past 680K and 410K subscribers. Now I build software. Same method: research, test, keep what works." width="100%"></a>
 
-- 🔭 I’m currently working on [Ruleta Randomness Analysis](https://github.com/raxinlab/ruleta-express-randomness-analysis)
+# Hi 👋, I'm Raymond
 
-- 🌱 I’m currently learning **Lead AI Engineer / Full-Stack Data Solutions Architect / AI-Agentic Data Engineer**
+Junior Software Developer from Santo Domingo, Dominican Republic 🇩🇴. I study Software Development at ITLA and Pure Mathematics at UASD, and I build business, fintech and data software.
 
-- 👯 I’m looking to collaborate on [MinecraftForge](https://github.com/MinecraftForge/MinecraftForge)
+**I'm looking for a junior developer role or internship**: part-time or full-time, remote or in Santo Domingo. I also take small software projects for businesses. I work in Spanish and English (C1).
 
-- 🤝 I’m looking for help with [Pactolus Engine Prototype AI](https://github.com/RaxDotPy/pactolus-engine-prototype-ai-solution-for-dr-informal-economy)
+[![Portfolio](https://img.shields.io/badge/Portfolio-raxlab.tech-3B1478?style=for-the-badge)](https://raxlab.tech)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-raxdotpy-5A2BB0?style=for-the-badge)](https://www.linkedin.com/in/raxdotpy)
+[![Email](https://img.shields.io/badge/Email-raxbsn%40gmail.com-FFC83D?style=for-the-badge)](mailto:raxbsn@gmail.com)
 
-- 💬 Ask me about **python, linux, git**
+## 🔭 What I've built
 
-- 📫 How to reach me **raxblxofficial@gmail.com**
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/raxinlab/pactolus-engine-prototype-ai-solution-for-dr-informal-economy"><img src="assets/pactolus.png" alt="Pactolus credit assessment screen showing a score of 653, medium risk" width="100%"></a>
+      <h3>Pactolus</h3>
+      <p>Credit scoring for shops with no credit history. It scores from 300 to 850, reads bank statements and explains every factor behind the result.</p>
+      <p><b>Python · FastAPI · React · TypeScript</b></p>
+      <p><a href="https://pactolus-engine-prototype.vercel.app">Live demo</a> · <a href="https://github.com/raxinlab/pactolus-engine-prototype-ai-solution-for-dr-informal-economy">Code</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://raxlab.tech/vendaxappdr"><img src="assets/vendaxappdr.png" alt="VendAxAppDR sale screen with products, subtotal, ITBIS and total" width="100%"></a>
+      <h3>VendAxAppDR</h3>
+      <p>A Windows point of sale and inventory app for Dominican shops. I fixed a tax bug that could charge 1,800% instead of 18%. It's a working demo, not ready for real data yet.</p>
+      <p><b>C# · Windows Forms · ADO.NET · SQL Server</b></p>
+      <p><a href="https://raxlab.tech/vendaxappdr">Case study</a> · <a href="https://github.com/raxinlab/VendAxAppDR">Code</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/raxinlab/ruleta-express-randomness-analysis"><img src="assets/ruleta.png" alt="Ruleta Express study: 33,181 draws collected, 25 models compared, 0 exploitable edges found" width="100%"></a>
+      <h3>Ruleta Express study</h3>
+      <p>Can you beat a lottery with math? I collected the draws, locked a test set and wrote the decision rule before looking. The answer was no, and I published it.</p>
+      <p><b>Python · pandas · SciPy · Bayesian statistics</b></p>
+      <p><a href="https://github.com/raxinlab/ruleta-express-randomness-analysis">Study and code</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://mochizuki-rd-demo.vercel.app"><img src="assets/mochizuki.png" alt="Share image of the Mochizuki RD concept site" width="100%"></a>
+      <h3>Mochizuki RD ordering site</h3>
+      <p>A concept site I built on my own to pitch to a food shop near UASD. You build your corn dog and the cart writes the WhatsApp order. It isn't the shop's official site.</p>
+      <p><b>JavaScript · Vite · HTML · CSS</b></p>
+      <p><a href="https://mochizuki-rd-demo.vercel.app">Live demo</a> · <a href="https://github.com/raxinlab/Mochizuki_demo">Code</a></p>
+    </td>
+  </tr>
+</table>
 
-- ⚡ Fun fact **I know how to make Minecraft Servers, but don't know how to code in Java**
+## 💻 What I work with
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/RaxDotPy) 
+| | |
+|---|---|
+| **Desktop and data** | C#, .NET Framework, Windows Forms, ADO.NET, SQL Server, PostgreSQL |
+| **Web and APIs** | Python, FastAPI, JavaScript, TypeScript, React |
+| **Analysis** | pandas, SciPy, Markov chains, Bayesian statistics, model validation |
+| **Tools** | Git, GitHub, PowerShell, Linux, Vercel, Cloudflare |
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=flat&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![Lua](https://img.shields.io/badge/lua-%232C2D72.svg?style=flat&logo=lua&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=flat&logo=google-cloud&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=flat&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=flat&logo=WordPress&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=flat&logo=postgresql&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=flat&logo=numpy&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat&logo=github&logoColor=white) ![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=flat&logo=Trello&logoColor=white) ![Bitwarden](https://img.shields.io/badge/bitwarden-%23175DDC.svg?style=flat&logo=bitwarden&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=flat&logo=microsoft%20sql%20server&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=flat&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=flat&logo=render&logoColor=white) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=flat&logo=gnu-bash&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=raxinlab&theme=transparent&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=raxinlab&theme=transparent&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=raxinlab&theme=transparent&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+I use Claude Code as an assistant to find bugs, test changes and write docs, and I say so.
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=raxinlab&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+## 🎬 Before code
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+I started making YouTube videos in 2014. I ran three channels that each earned a Silver Play Button, and two of them passed 680K and 410K subscribers. Every title and thumbnail was a hypothesis, and I kept the ones the data supported.
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=raxinlab&limit=5&theme=dark&combine_all_yearly_contributions=true)
+Those channels are gone now, so I keep [the receipts](https://raxlab.tech/receipts): where every number comes from, and what I don't claim.
+
+## ⚡ Two more things
+
+- **Next on the list:** [Tantalus-Pardon](https://github.com/raxinlab/Tantalus-Pardon), a planner that turns scattered grocery prices into a cheaper shopping plan. The design is done; the code isn't started.
+- **Fun fact:** I know how to set up Minecraft servers, but I don't know how to code in Java.
 
 ---
-[![](https://komarev.com/ghpvc/?username=RaxDotPy&icon=0&color=0)](https://visitcount.itsvg.in)
 
-  ## 💰 You can help me by Donating
-  [![Ko-Fi](https://img.shields.io/badge/Ko--fi-F16061?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/https://ko-fi.com/raxdotpy) 
-
-  
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+**Got a role or a project?** Write to me at [raxbsn@gmail.com](mailto:raxbsn@gmail.com). En español también: [raxlab.tech/es](https://raxlab.tech/es/).
